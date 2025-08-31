@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific
+claude_communication/request_*.json
+claude_communication/response_*.txt
+claude_communication/CLAUDE_TASK_*.md
+claude_communication/PROCESS_*.md
+*.log
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test files
+test_*.py
+temp_*.py
+draft_*.py
+
+# Build artifacts
+*.exe
+*.spec
+build/
+dist/
+
+# Documentation
+*.bak
+PRD.md
+TRD.md
+TODO.md
